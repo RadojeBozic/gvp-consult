@@ -9,7 +9,7 @@ import coverImage from '../../assets/images/news/2026-07-28-pfas-doc.jpg'
   <img
     :src="coverImage"
     alt="Declaration of Conformity prema PPWR uredbi"
-    class="w-full h-64 object-cover"
+    class="w-full h-80 object-contain bg-white"
   />
 
   <div class="p-8">
