@@ -1,6 +1,7 @@
 <script setup>
 import PetRecycledContent from './news/PetRecycledContent.vue'
 import FcmMigrationContent from './news/FcmMigrationContent.vue'
+import PfasDocContent from './news/PfasDocContent.vue'
 </script>
 
 <template>
@@ -24,6 +25,7 @@ import FcmMigrationContent from './news/FcmMigrationContent.vue'
 
       <PetRecycledContent />
       <FcmMigrationContent />
+      <PfasDocContent />
 
     </div>
 
