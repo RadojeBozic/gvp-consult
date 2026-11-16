@@ -1,31 +1,12 @@
 <script setup>
-import { CalendarDays, GraduationCap, Users } from '@lucide/vue'
+import { computed } from 'vue'
+import { events, eventUrl, formatEventDate } from './events/events.js'
 
-import bezbednost from '../assets/images/bezbednost.jpg'
-import kozmetika from '../assets/images/cosmetics.jpg'
-import seminar from '../assets/images/seminar.jpg'
+const props = defineProps({
+  showAll: Boolean,
+})
 
-const events = [
-  {
-  icon: GraduationCap,
-  image: bezbednost,
-  contain: true,
-  title: 'Bezbednost predmeta opšte upotrebe',
-  text: 'Edukativni sadržaji o pravilnom razumevanju hemije, bezbednosti proizvoda i odgovornom informisanju potrošača.'
-},
-  {
-    icon: CalendarDays,
-    image: kozmetika,
-    title: 'Kozmetika, suplementi i online prodaja',
-    text: 'Stručna upozorenja i edukacije o reklamiranju proizvoda, dokumentaciji i rizicima kupovine putem društvenih mreža.'
-  },
-  {
-    icon: Users,
-    image: seminar,
-    title: 'Seminari i stručna savetovanja',
-    text: 'Učešće na stručnim seminarima iz oblasti ambalaže, kozmetike, deterdženata, obeležavanja i regulatorne usklađenosti.'
-  }
-]
+const visibleEvents = computed(() => props.showAll ? events : events.slice(0, 3))
 </script>
 
 <template>
@@ -36,9 +17,9 @@ const events = [
           Događaji i edukacije
         </span>
 
-        <h2 class="text-4xl font-serif font-bold mt-4 text-[#222222]">
-          Seminari, konferencije i stručna savetovanja
-        </h2>
+        <component :is="showAll ? 'h1' : 'h2'" class="mt-4 font-serif text-3xl font-bold text-[#222222] sm:text-4xl">
+          {{ showAll ? 'Svi događaji' : 'Seminari, konferencije i stručna savetovanja' }}
+        </component>
 
         <div class="section-divider"></div>
 
@@ -49,11 +30,11 @@ const events = [
         </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-8">
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         <article
-          v-for="event in events"
-          :key="event.title"
-          class="bg-[#f8f5f1] rounded-xl overflow-hidden shadow card-hover"
+          v-for="event in visibleEvents"
+          :key="event.slug"
+          class="card-hover flex flex-col overflow-hidden rounded-xl bg-[#f8f5f1] shadow"
         >
           <div class="relative">
             <img
@@ -61,7 +42,7 @@ const events = [
               :alt="event.title"
               :class="[
                 event.contain
-                  ? 'h-80 w-full object-contain bg-[#eef4df] p-3'
+                  ? 'h-56 w-full object-contain bg-[#eef4df] p-3'
                   : 'h-56 w-full object-cover'
               ]"
             />
@@ -76,16 +57,28 @@ const events = [
             </div>
           </div>
 
-          <div class="p-7 pt-10">
-            <h3 class="font-semibold text-xl mb-3 text-[#222222]">
+          <div class="flex flex-1 flex-col p-7 pt-10">
+            <p v-if="event.date" class="mb-2 text-sm text-gray-600">
+              Datum održavanja: <time :datetime="event.date">{{ formatEventDate(event.date) }}</time>
+            </p>
+            <component :is="showAll ? 'h2' : 'h3'" class="mb-3 text-xl font-semibold text-[#222222]">
               {{ event.title }}
-            </h3>
+            </component>
 
-            <p class="text-gray-600 leading-relaxed">
+            <p class="mb-5 text-gray-600 leading-relaxed">
               {{ event.text }}
             </p>
+            <a :href="eventUrl(event.slug)" :aria-label="'Pročitajte više: ' + event.title" class="mt-auto self-start font-semibold text-orange-700 hover:underline">
+              Pročitajte više <span aria-hidden="true">→</span>
+            </a>
           </div>
         </article>
+      </div>
+
+      <div v-if="!showAll" class="mt-10 text-center">
+        <a href="/dogadjaji/index.html" class="inline-block rounded-lg bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">
+          Svi događaji
+        </a>
       </div>
     </div>
   </section>
