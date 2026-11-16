@@ -1,35 +1,56 @@
 <script setup>
-import PetRecycledContent from './news/PetRecycledContent.vue'
-import FcmMigrationContent from './news/FcmMigrationContent.vue'
-import PfasDocContent from './news/PfasDocContent.vue'
+import { computed } from 'vue'
+import { news, newsUrl } from './news/news.js'
+
+const props = defineProps({
+  showAll: Boolean,
+})
+
+const posts = computed(() => props.showAll ? news : news.slice(0, 3))
+
+function displayDate(date) {
+  return date.split('-').reverse().join('.') + '.'
+}
 </script>
 
 <template>
-<section id="news" class="py-20 bg-[#f8f5f1]">
+  <section id="news" class="bg-[#f8f5f1] py-14 sm:py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="mb-12 text-center">
+        <span class="text-sm uppercase tracking-widest text-orange-500">Aktuelnosti</span>
+        <component :is="showAll ? 'h1' : 'h2'" class="mt-4 font-serif text-3xl font-bold sm:text-4xl">
+          {{ showAll ? 'Sve vesti' : 'Stručne novosti i regulatorne informacije' }}
+        </component>
+      </div>
 
-  <div class="max-w-7xl mx-auto px-6">
+      <div class="section-divider"></div>
 
-    <div class="text-center mb-12">
-      <span class="uppercase text-orange-500 tracking-widest text-sm">
-        Aktuelnosti
-      </span>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <article v-for="post in posts" :key="post.slug" class="card-hover flex flex-col overflow-hidden rounded-xl bg-white shadow">
+          <img :src="post.image" alt="" class="h-56 w-full"
+            :class="post.showFullImage ? 'object-contain' : 'object-cover'" loading="lazy" />
 
-      <h2 class="text-4xl font-serif font-bold mt-4">
-        Stručne novosti i regulatorne informacije
-      </h2>
+          <div class="flex flex-1 flex-col p-6">
+            <div class="mb-3 flex flex-wrap gap-x-3 gap-y-1 text-sm">
+              <time v-if="post.date" :datetime="post.date" class="text-gray-600">{{ post.dateLabel || displayDate(post.date) }}</time>
+              <span class="font-semibold text-orange-700">{{ post.category }}</span>
+            </div>
+            <component :is="showAll ? 'h2' : 'h3'" class="mb-3 text-xl leading-snug font-semibold">
+              {{ post.title }}
+            </component>
+            <p class="mb-5 leading-relaxed text-gray-700">{{ post.excerpt }}</p>
+            <a :href="newsUrl(post.slug)" :aria-label="'Pročitajte više: ' + post.title" class="mt-auto self-start font-semibold text-orange-700 hover:underline">
+              Pročitajte više <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div v-if="!showAll" class="mt-10 text-center">
+        <a href="/vesti/index.html" class="inline-block rounded-lg bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">
+          Sve vesti
+        </a>
+      </div>
     </div>
-
-    <div class="section-divider"></div>
-
-    <div class="grid lg:grid-cols-2 gap-10">
-
-      <PetRecycledContent />
-      <FcmMigrationContent />
-      <PfasDocContent />
-
-    </div>
-
-  </div>
-
-</section>
+  </section>
 </template>
