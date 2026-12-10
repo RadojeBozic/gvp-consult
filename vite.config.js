@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 
-const sectionPages = ['./vesti/', './dogadjaji/', './en/news/'].flatMap((path) => {
+const sectionPages = ['./vesti/', './dogadjaji/', './en/news/', './en/events/', './en/blog/'].flatMap((path) => {
   const directory = new URL(path, import.meta.url)
   return readdirSync(directory)
     .filter((name) => name.endsWith('.html'))

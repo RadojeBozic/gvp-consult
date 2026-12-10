@@ -1,3 +1,4 @@
+import { isEnglish } from '../../locales/index.js'
 import { CalendarDays, GraduationCap, Users } from '@lucide/vue'
 
 import bezbednost from '../../assets/images/bezbednost.jpg'
@@ -47,7 +48,7 @@ export const events = [
 ]
 
 export function eventUrl(slug) {
-  return `/dogadjaji/${slug}.html`
+  return isEnglish ? `/en/events/${slug}.html` : `/dogadjaji/${slug}.html`
 }
 
 export function formatEventDate(date) {

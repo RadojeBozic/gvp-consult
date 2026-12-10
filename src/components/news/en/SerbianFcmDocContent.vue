@@ -1,10 +1,11 @@
 <script setup>
+import GraphicText from '../../GraphicText.vue'
 import coverImage from '../../../assets/images/news/deklaracija_o_usaglasenosti.jpg'
 </script>
 <template>
   <article class="overflow-hidden rounded-xl bg-white shadow-lg">
-    <img :src="coverImage" alt="Original infographic in Serbian; English article follows" class="max-h-[32rem] w-full object-contain" />
-    <p class="px-6 pt-3 text-sm text-gray-600">Original infographic in Serbian. English text follows below.</p>
+    <img :src="coverImage" alt="Infographic on food contact material Declarations of Compliance" class="max-h-[32rem] w-full object-contain" />
+    <GraphicText name="doc-fcm-srbija" />
     <div class="space-y-5 p-6 leading-8 text-gray-700 sm:p-8">
       <div class="text-sm font-semibold text-orange-700">FCM / Serbia</div>
       <h2 class="font-serif text-2xl leading-tight font-bold sm:text-3xl">Declarations of Compliance (DoC) — now fully applicable to FCM in Serbia</h2>

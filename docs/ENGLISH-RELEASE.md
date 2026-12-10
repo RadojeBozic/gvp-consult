@@ -1,108 +1,155 @@
-# Prvo englesko izdanje — lokalni pregled
+# Kompletno englesko izdanje GVP Consult
 
-Datum pripreme: 10. decembar 2026. Objava nije izvršena. Engleski tekstovi su radni prevodi za odobrenje klijentkinje.
+Pripremljeno lokalno 10. decembra 2026. Nema objave, git commit-a ili push-a. `dist/` je izlaz za sledeći prenos preko FileZille.
 
-## Rute
+## Obim
 
-- `/en/` — sve sekcije početne i navigacija na engleskom.
-- `/en/biography.html` — puna aktivna biografija, prevedena iz `public/biografija.html`.
-- `/en/news/index.html` — samo dve prevedene vesti.
-- `/en/news/laboratorijski-izvestaj-ambalaza.html`.
-- `/en/news/doc-fcm-srbija.html`.
+- 6 od 6 blogova prevedeno u celosti.
+- 6 od 6 vesti prevedeno u celosti (4 dopunjene u ovom koraku).
+- 4 od 4 događaja prevedeno u celosti, uključujući postojeći program događaja.
+- 13 originalnih rasterskih grafika dobilo je čitljiv engleski prepis natpisa uz sliku. Slike nisu precrtavane niti su u njima menjani podaci. Fotografija PET vesti, fotografija kozmetike i naslovna grafika CFREP vodiča ne zahtevaju prevod srpskih natpisa.
+- Prevedeni su postojeći potpisi, nazivi funkcija i institucija u grafikama i alternativni opisi slika. Imena i stručne skraćenice ostaju prepoznatljivi.
 
-Srpski URL-ovi ostaju isti. Blog i događaji ostaju na srpskom; engleski linkovi nose oznaku „in Serbian“. Izvorne infografike takođe ostaju na srpskom i označene su kao takve; ceo tekst obe vesti je preveden ispod slike.
+## Arhive i veze
+
+- `/en/blog/`: svih šest članaka; koristi isti `BlogPreview.vue` i zajedničke podatke kao početna.
+- `/en/news/index.html`: svih šest vesti.
+- `/en/events/index.html`: sva četiri događaja.
+- Svako Read more dugme na engleskoj početnoj i u arhivama vodi na engleski članak.
+- View all articles vodi na `/en/blog/`.
+- Konkretna PFAS/PPWR kartica vodi na `/en/blog/pfas-ppwr-i-laboratorijska-ispitivanja.html`.
+- Svih 16 članaka ima preklopnik na stvarnu srpsku/englesku verziju. Srpski URL-ovi su sačuvani.
+- Engleska blog arhiva nema zasebnu srpsku arhivsku stranicu: njen SR link vodi na postojeću sekciju `/#blog`. Zbog toga nije napravljen lažni hreflang par između engleske arhive i srpske početne.
+
+## URL-ovi članaka
+
+| SR URL | EN URL |
+|---|---|
+| `/blog/ambalaza-bezbedna-za-hranu.html` | `/en/blog/ambalaza-bezbedna-za-hranu.html` |
+| `/blog/deklaracija-o-usaglasenosti-doc.html` | `/en/blog/deklaracija-o-usaglasenosti-doc.html` |
+| `/blog/instagram-kozmetika-i-bezbednost-proizvoda.html` | `/en/blog/instagram-kozmetika-i-bezbednost-proizvoda.html` |
+| `/blog/izmene-eu-regulative-1223-2009.html` | `/en/blog/izmene-eu-regulative-1223-2009.html` |
+| `/blog/pfas-ppwr-i-laboratorijska-ispitivanja.html` | `/en/blog/pfas-ppwr-i-laboratorijska-ispitivanja.html` |
+| `/blog/ppwr-clan-5-tacka-5.html` | `/en/blog/ppwr-clan-5-tacka-5.html` |
+| `/vesti/laboratorijski-izvestaj-ambalaza.html` | `/en/news/laboratorijski-izvestaj-ambalaza.html` |
+| `/vesti/doc-fcm-srbija.html` | `/en/news/doc-fcm-srbija.html` |
+| `/vesti/pfhxa-reach.html` | `/en/news/pfhxa-reach.html` |
+| `/vesti/pfas-doc-ppwr.html` | `/en/news/pfas-doc-ppwr.html` |
+| `/vesti/reciklirani-sadrzaj-pet.html` | `/en/news/reciklirani-sadrzaj-pet.html` |
+| `/vesti/fcm-migracija-i-sadrzaj.html` | `/en/news/fcm-migracija-i-sadrzaj.html` |
+| `/dogadjaji/ambipak-vebinar.html` | `/en/events/ambipak-vebinar.html` |
+| `/dogadjaji/bezbednost-predmeta-opste-upotrebe.html` | `/en/events/bezbednost-predmeta-opste-upotrebe.html` |
+| `/dogadjaji/kozmetika-suplementi-i-online-prodaja.html` | `/en/events/kozmetika-suplementi-i-online-prodaja.html` |
+| `/dogadjaji/seminari-i-strucna-savetovanja.html` | `/en/events/seminari-i-strucna-savetovanja.html` |
+
+## Spoljni izvori i originali
+
+Jedini spoljni izvor sa oznakom „in Serbian“ je originalni sajt organizatora, https://www.ambipak.rs/, povezan iz događaja Ambipak vebinar i Seminari i stručna savetovanja. Interni članci i događaji nemaju tu oznaku.
+
+Evropska komisija je ostala povezana sa engleskom dokumentacijom o recikliranom sadržaju PET boca. U engleskoj PFAS/DoC vesti skraćena LinkedIn veza zamenjena je proverljivom engleskom stranicom izdavača CFREP, sa vezom za preuzimanje vodiča: https://cfrep.eu/guidelines-for-demonstration-of-compliance-with-pfas-requirements-under-article-55-ppwr/ . Srpski izvorni tekst i njegova veza nisu menjani.
+
+Originalne grafike zadržavaju srpske natpise, ali su svi njihovi natpisi dostupni na engleskom kao pravi HTML tekst uz grafiku, uključujući brojeve, izvore, potpise, imena i funkcije. Originalna adresa „www.ambipak/edukacija“ iz grafike preneta je kao tekst, bez izmišljanja ispravljenog URL-a. PFHxA grafika sadrži i izvorni skraćeni URL propisa kao deo prepisa; nije predstavljen kao srpski izvor.
+
+## Rezultati provera
+
+### Build
+
+`npm run build` uspešno pokreće prebuild generator šest punih engleskih blogova, pa Vite. `git diff --check` prolazi. Konačni `dist/` je osvežen.
+
+### Dugmad i direktni URL-ovi
+
+U lokalnom pregledaču otvoreno je svih 28 Read more dugmadi: 12 na početnoj, 6 u blog arhivi, 6 u arhivi vesti i 4 u arhivi događaja. Svako vodi na engleski članak. Provereni su View all articles, All news i All events. Svih 16 članaka otvarano je i direktnim URL-om. Svih 41 URL-ova iz sitemapa vraća HTTP 200.
+
+### Preklopnik i srpski sadržaj
+
+Proveren je SR → EN povratni prelazak za svih 16 parova članaka. Svi parovi ostaju na istom članku. Proverom tekstualnih segmenata potvrđeno je da svih šest originalnih srpskih blogova zadržava isti tekst tela; dodati su samo navigacija i SEO, uz zajedničke stilske dopune. Ranije engleske početna i biografija ostaju uključene.
+
+### SEO i potpunost
+
+Svih 41 stranica ima odgovarajući lang, sopstveni canonical, opis, Open Graph i Twitter podatke. Proverene su uzajamne hreflang veze stvarnih parova i postojanje lokalnih statičkih resursa. Sitemap je validan XML sa 41 jedinstvenim URL-om; nema izmišljenih prevoda niti sidara. Generator i dodatna provera potvrđuju svih 219 jedinstvenih prevodilačkih segmenata šest blogova, ne samo naslove i sažetke.
+
+### Mobilni i desktop prikaz
+
+Na širini 390 px provereno je svih 16 članaka i tri arhive: nema horizontalnog prelivanja, tekstovi prepisa imaju najmanje 16 px, a preklopnici ostaju dostupni. Vizuelno provereni PFAS blog, Ambipak događaj i engleska blog arhiva; desktop arhiva proverena i na 1280 px. Nema zabeleženih grešaka JavaScript konzole u proveravanim prikazima. Ovo je provera u pregledaču, ne na fizičkom telefonu.
 
 ## Održavanje
 
-`src/locales/en.js` sadrži engleski rečnik. Ključevi su postojeći srpski tekstovi; `t()` na SR stranici vraća original. Ako se promeni srpski ključ, treba uskladiti i rečnik. Jezik određuje HTML `lang`, bez automatskog preusmeravanja po jeziku pregledača.
+- `src/content/blog.en.json`: puni prevodi blogova, SEO opisi i alt opisi. Ključevi su izvorni srpski tekstualni segmenti.
+- `scripts/generate-english-blog.mjs`: pre svakog builda generiše `public/en/blog/*.html` iz postojećeg srpskog šablona i rečnika. Ako izvor dobije nepreveden segment, build se prekida umesto da tiho objavi srpski tekst na EN stranici.
+- `src/content/graphics.en.json` i `GraphicText.vue`: zajednički čitljivi engleski prepisi. Generator blogova koristi isti izvor kao Vue vesti i događaji.
+- `src/components/blog/posts.js`: jedinstveni podaci kartica za početnu i arhivu.
+- Vesti zadržavaju postojeće komponente i `news.js`; `english.js` registruje svih šest EN varijanti.
+- Događaji zadržavaju `events.js`, `Events.vue` i `EventPage.vue`; tekstove lokalizuje postojeći rečnik `src/locales/en.js`.
+- Jezik određuje HTML lang; nema preusmeravanja po jeziku pregledača.
+- Verzija URL-a statičkog blog CSS-a sprečava zadržavanje prethodnih stilova u kešu.
 
-`src/components/news/english.js` registruje samo raspoložive prevode. Dodavanje nove EN vesti zahteva zapis u tom registru, komponentu u `src/components/news/en/`, HTML ulaz u `en/news/`, uzajamne SEO veze u SR i EN ulazima i ažuriranje sitemapa. Filtriranje prevoda se obavlja pre izbora prve tri vesti.
+## Stručni pregled pre objave
 
-Biografija ostaje zaseban statički HTML u `public/en/`; Vite je kopira u izlaz. Držati je sadržajno usklađenu sa srpskom verzijom.
+Radni prevodi prenose postojeći sadržaj, uključujući njegove datume i stručne tvrdnje; ovo nije ažuriranje propisa. Potvrditi nazive DoC (Compliance za FCM, Conformity u PPWR tekstu), FCM, PIF, GMP, stručna zvanja i nazive institucija iz ranijeg izdanja. Izvorna PPWR infografika koristi oznake „Cr (IV)“ i „TIF TOF“; one su jasno označene u engleskom prepisu kao oznake originala, bez tihog ispravljanja. Klijentkinja treba da potvrdi stručni smisao izvornog sadržaja i prevoda.
 
-## Pre objave potvrditi
+## Objava
 
-| Izvorni termin | Radni engleski naziv / pitanje za potvrdu |
-|---|---|
-| FCM | Food Contact Materials; u opisima i „food contact materials and articles“ |
-| DoC za FCM | Declaration of Compliance; izvorni SR tekstovi mešaju Compliance i Conformity. U EN tekstovima o FCM korišćen je Compliance. |
-| Deklaracija za igračke | Declaration of Conformity; potvrditi prema vrsti dokumenta. |
-| Deklaracija proizvoda | Product label / labelling, kada se misli na podatke na proizvodu, ne DoC. |
-| PIF | Product Information File |
-| GMP | Good Manufacturing Practice |
-| Predmeti opšte upotrebe | Consumer products; potvrditi prevod pravne kategorije i naslova zakona. |
-| dipl. hem. / diplomirani hemičar | Graduate Chemist; nije pretpostavljena ekvivalencija sa BSc/MSc. |
-| spec. san. hem. | Specialist in Sanitary Chemistry |
-| PR / preduzetnik | Sole Proprietor |
-| Zakon i pravilnik u vesti | Law on Consumer Products / Rulebook on materials and articles in contact with food — radni, nezvanični nazivi. |
-| Institucije i funkcije | Centre for Food Testing; Institute for Standardization of Serbia; Faculty of Chemistry, Faculty of Sciences and Mathematics; Independent specialist — potvrditi zvanične i istorijske nazive. |
+Lokalni pregled: http://127.0.0.1:4174/en/ . Posle odobrenja tekstova preneti sadržaj `dist/` u postojeći koren sajta, uključujući `assets/`, `en/`, izmenjene srpske HTML stranice, `blog/blog.css` i sitemap. Ne prenositi `src/`, `node_modules/` ili dokumentaciju. Prvo preneti resurse, zatim HTML i sitemap; ne uklanjati stare resurse dok novi HTML nije dostupan.
 
-Klijentkinja treba da odobri i stručni smisao celih prevoda, posebno pasus o petogodišnjem okviru i reference na propise. Srpski sadržaj nije stručno prepravljan. PPWR, PFAS, PFHxA, REACH, HACCP i IFS ostaju izvorne skraćenice.
+Slika `src/assets/images/ambipak_vebinar.jpg` je sada praćena Gitom i ulazi u build. U ovom koraku nije menjana.
 
-## Build i lokalni pregled
+## Izmenjeni postojeći fajlovi
 
-Pokrenuti `npm run build`, pa `npm run preview -- --host 127.0.0.1` i otvoriti prikazanu lokalnu adresu. Na hosting se preko FileZille prenosi sadržaj `dist/`, uključujući zajednički `assets/`, nove `en/` stranice i sitemap. Ne prenositi `src/` ili `node_modules/`.
-
-Build koristi `src/assets/images/ambipak_vebinar.jpg`: slika postoji, uvozi je `events.js`, ulazi u `dist/assets/`, ali je pri pripremi izdanja bila nepraćena Gitom. Status nije menjan niti je pravljen commit. Za ponovljiv build iz čistog klona mora biti uključena u verzionisanje.
-
-Kontakt forma već nije imala obradu slanja; ovo izdanje prevodi njen prikaz, ne dodaje backend. Postojeći korisni linkovi sa `href="#"` ostaju takvi. SEO naslovi, opisi, canonical i hreflang stvarnih jezičkih parova nalaze se u izvornim HTML fajlovima, a ne samo u Vue runtime-u.
-
-## Promenjeni postojeći fajlovi
-
-- `index.html`
-- `public/biografija.html`
+- `dogadjaji/ambipak-vebinar.html`
+- `dogadjaji/bezbednost-predmeta-opste-upotrebe.html`
+- `dogadjaji/index.html`
+- `dogadjaji/kozmetika-suplementi-i-online-prodaja.html`
+- `dogadjaji/seminari-i-strucna-savetovanja.html`
+- `package.json`
+- `public/blog/ambalaza-bezbedna-za-hranu.html`
+- `public/blog/blog.css`
+- `public/blog/deklaracija-o-usaglasenosti-doc.html`
+- `public/blog/instagram-kozmetika-i-bezbednost-proizvoda.html`
 - `public/blog/izmene-eu-regulative-1223-2009.html`
+- `public/blog/pfas-ppwr-i-laboratorijska-ispitivanja.html`
 - `public/blog/ppwr-clan-5-tacka-5.html`
 - `public/sitemap.xml`
-- `src/components/About.vue`
-- `src/components/Benefits.vue`
 - `src/components/BlogPreview.vue`
-- `src/components/Contact.vue`
 - `src/components/Events.vue`
-- `src/components/FAQ.vue`
-- `src/components/Footer.vue`
-- `src/components/Header.vue`
-- `src/components/Hero.vue`
 - `src/components/NewsArchive.vue`
-- `src/components/Services.vue`
-- `src/components/Testimonials.vue`
-- `src/components/UsefulLinks.vue`
-- `src/components/news/NewsPage.vue`
-- `src/components/news/news.js`
-- `vesti/doc-fcm-srbija.html`
-- `vesti/index.html`
-- `vesti/laboratorijski-izvestaj-ambalaza.html`
-- `vite.config.js`
-
-## Novi fajlovi
-
-- `en/index.html`
-- `en/news/doc-fcm-srbija.html`
-- `en/news/index.html`
-- `en/news/laboratorijski-izvestaj-ambalaza.html`
-- `public/en/biography.html`
-- `src/components/LanguageSwitch.vue`
+- `src/components/events/EventPage.vue`
+- `src/components/events/events.js`
 - `src/components/news/en/LabReportContent.vue`
 - `src/components/news/en/SerbianFcmDocContent.vue`
 - `src/components/news/english.js`
 - `src/locales/en.js`
-- `src/locales/index.js`
+- `vesti/fcm-migracija-i-sadrzaj.html`
+- `vesti/pfas-doc-ppwr.html`
+- `vesti/pfhxa-reach.html`
+- `vesti/reciklirani-sadrzaj-pet.html`
+- `vite.config.js`
 
-- `docs/ENGLISH-RELEASE.md` — uputstvo za pregled, terminologija i spisak izmena.
+## Novi fajlovi
 
-## Rezultati provera — 10. decembar 2026.
-
-- `npm run build`: uspešno; konačni `dist/` osvežen posle završnih korekcija.
-- `git diff --check`: bez grešaka.
-- Direktan HTTP pristup svih pet EN ruta, SR početnoj, arhivi, biografiji i neprevedenoj vesti: 200.
-- Statička kontrola 10 HTML stranica (pet parova): ispravan jezik, sopstveni canonical, uzajamni SR/EN hreflang, opisi, Open Graph/Twitter i postojanje navedenih lokalnih resursa.
-- Sitemap: ispravan XML, 25 jedinstvenih URL-ova, svi imaju fajl u `dist/`; nema izmišljenih EN prevoda.
-- Pregledač: EN početna i arhiva prikazuju dve prevedene vesti; SR početna tri, SR arhiva svih šest.
-- Preklopnik: očuvanje `#services` u oba smera; stvarni par SR/EN na vesti i biografiji; neprevedena vest vodi na jasno označenu englesku arhivu.
-- Mobilni viewport 390 px: preklopnik vidljiv uz zatvoren meni, meni se otvara i zatvara nakon izbora sekcije; biografija i arhiva bez horizontalnog prelivanja.
-- Dodatno proverena početna na 320 px i zaglavlje na 1024 px; nema horizontalnog prelivanja. Proveren i desktop raspored. Ovo su provere u pregledaču, ne na fizičkom telefonu.
-- EN vest se otvara direktno i posle osvežavanja; originalna infografika označena je kao srpska.
-- SR biografija, vest, arhiva događaja i blog ostaju dostupni sa srpskim tekstom; dve pogrešne blog `lang` oznake su ispravljene.
-- U proveravanim prikazima nisu zabeležene JavaScript greške konzole.
-
-Lokalni pregled ovog izdanja pokrenut je na `http://127.0.0.1:4174/en/`. Javni domen i hosting nisu menjani. Nisu rađeni git commit, push ili prenos preko FileZille.
+- `en/blog/index.html`
+- `en/events/ambipak-vebinar.html`
+- `en/events/bezbednost-predmeta-opste-upotrebe.html`
+- `en/events/index.html`
+- `en/events/kozmetika-suplementi-i-online-prodaja.html`
+- `en/events/seminari-i-strucna-savetovanja.html`
+- `en/news/fcm-migracija-i-sadrzaj.html`
+- `en/news/pfas-doc-ppwr.html`
+- `en/news/pfhxa-reach.html`
+- `en/news/reciklirani-sadrzaj-pet.html`
+- `public/en/blog/ambalaza-bezbedna-za-hranu.html`
+- `public/en/blog/deklaracija-o-usaglasenosti-doc.html`
+- `public/en/blog/instagram-kozmetika-i-bezbednost-proizvoda.html`
+- `public/en/blog/izmene-eu-regulative-1223-2009.html`
+- `public/en/blog/pfas-ppwr-i-laboratorijska-ispitivanja.html`
+- `public/en/blog/ppwr-clan-5-tacka-5.html`
+- `scripts/generate-english-blog.mjs`
+- `src/blog-main.js`
+- `src/components/GraphicText.vue`
+- `src/components/blog/BlogArchive.vue`
+- `src/components/blog/posts.js`
+- `src/components/news/en/FcmMigrationContent.vue`
+- `src/components/news/en/PetRecycledContent.vue`
+- `src/components/news/en/PfasDocContent.vue`
+- `src/components/news/en/PfhxaReachContent.vue`
+- `src/content/blog.en.json`
+- `src/content/graphics.en.json`

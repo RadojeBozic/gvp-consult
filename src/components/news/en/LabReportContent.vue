@@ -1,10 +1,11 @@
 <script setup>
+import GraphicText from '../../GraphicText.vue'
 import coverImage from '../../../assets/images/news/koliko_vazi.jpg'
 </script>
 <template>
   <article class="overflow-hidden rounded-xl bg-white shadow-lg">
-    <img :src="coverImage" alt="Original infographic in Serbian; English article follows" class="max-h-[32rem] w-full object-contain" />
-    <p class="px-6 pt-3 text-sm text-gray-600">Original infographic in Serbian. English text follows below.</p>
+    <img :src="coverImage" alt="Infographic on packaging laboratory test reports" class="max-h-[32rem] w-full object-contain" />
+    <GraphicText name="laboratorijski-izvestaj-ambalaza" />
     <div class="space-y-5 p-6 leading-8 text-gray-700 sm:p-8">
       <div class="flex flex-wrap gap-x-3 gap-y-1 text-sm text-gray-600"><time datetime="2026-09">September 2026</time><span class="font-semibold text-orange-700">Packaging / Laboratory testing</span></div>
       <h2 class="font-serif text-2xl leading-tight font-bold sm:text-3xl">How long is a packaging laboratory test report “valid”?</h2>

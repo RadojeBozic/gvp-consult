@@ -28,7 +28,7 @@ function displayDate(date) {
 
       <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         <article v-for="post in posts" :key="post.slug" class="card-hover flex flex-col overflow-hidden rounded-xl bg-white shadow">
-          <img :src="post.image" :alt="isEnglish ? 'Original infographic in Serbian' : ''" class="h-56 w-full"
+          <img :src="post.image" :alt="isEnglish ? (post.imageAlt || post.title) : ''" class="h-56 w-full"
             :class="post.showFullImage ? 'object-contain' : 'object-cover'" loading="lazy" />
 
           <div class="flex flex-1 flex-col p-6">

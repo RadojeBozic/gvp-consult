@@ -67,16 +67,16 @@ const visibleEvents = computed(() => props.showAll ? events : events.slice(0, 3)
             <p class="mb-5 text-gray-600 leading-relaxed">
               {{ t(event.text) }}
             </p>
-            <a :href="eventUrl(event.slug)" hreflang="sr" :aria-label="t('Pročitajte više: ') + t(event.title) + (isEnglish ? ' (in Serbian)' : '')" class="mt-auto self-start font-semibold text-orange-700 hover:underline">
-              {{ t("Pročitajte više") }}<span v-if="isEnglish"> (in Serbian)</span> <span aria-hidden="true">→</span>
+            <a :href="eventUrl(event.slug)" :hreflang="isEnglish ? 'en' : 'sr'" :aria-label="t('Pročitajte više: ') + t(event.title)" class="mt-auto self-start font-semibold text-orange-700 hover:underline">
+              {{ t("Pročitajte više") }} <span aria-hidden="true">→</span>
             </a>
           </div>
         </article>
       </div>
 
       <div v-if="!showAll" class="mt-10 text-center">
-        <a href="/dogadjaji/index.html" hreflang="sr" class="inline-block rounded-lg bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">
-          {{ t("Svi događaji") }}<span v-if="isEnglish"> (in Serbian)</span>
+        <a :href="isEnglish ? '/en/events/index.html' : '/dogadjaji/index.html'" :hreflang="isEnglish ? 'en' : 'sr'" class="inline-block rounded-lg bg-orange-600 px-8 py-3 font-semibold text-white hover:bg-orange-700">
+          {{ t("Svi događaji") }}
         </a>
       </div>
     </div>

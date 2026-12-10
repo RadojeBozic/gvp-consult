@@ -1,4 +1,4 @@
-// Draft English copy for client review. Serbian source strings are stable lookup keys.
+// English copy for client review. Serbian source strings are stable lookup keys.
 export default {
   "Početna": "Home",
   "O nama": "About",
@@ -233,5 +233,12 @@ export default {
   "Procena usklađenosti sa domaćim i EU propisima": "Assessment of compliance with Serbian and EU regulations",
   "Obuke o usklađenosti sa propisima o bezbednosti proizvoda": "Training on product safety regulatory compliance",
   "Gordana Vraštanović Pavićević, spec. san. hem.": "Gordana Vraštanović Pavićević, Specialist in Sanitary Chemistry",
-  "Pogledajte profil": "View profile"
+  "Pogledajte profil": "View profile",
+  "Navigacija događaja": "Event navigation",
+  "← Događaji na početnoj": "← Events on the homepage",
+  "Vebinar „Ambalaža između održivosti i bezbednosti: PPWR u EU i novi Pravilnik u Srbiji“ obuhvata:": "The webinar “Packaging between sustainability and safety: PPWR in the EU and the new Rulebook in Serbia” covers:",
+  "Razgovore o konkretnim situacijama iz prakse u vezi sa PPWR zahtevima sa kojima se domaće kompanije susreću prilikom izvoza u EU.": "Discussion of real-life situations concerning PPWR requirements that Serbian companies encounter when exporting to the EU.",
+  "Objašnjenja i smernice za prilagođavanje dizajna ambalaže zahtevima reciklabilnosti i pripremu za nove zahteve u vezi sa recikliranom plastikom.": "Explanations and guidance on adapting packaging design to recyclability requirements and preparing for new requirements concerning recycled plastics.",
+  "Tumačenje novog pravilnika Republike Srbije u kontekstu povezanosti bezbednosti ambalaže, održivosti, reciklabilnosti i usklađenosti sa regulativom EU.": "Interpretation of Serbia's new Rulebook in the context of the links between packaging safety, sustainability, recyclability and EU regulatory compliance.",
+  "Tri stručnjakinje iz svojih oblasti predstaviće najnovije regulatorne zahteve, razjasniti nedoumice i odgovarati na pitanja učesnika.": "Three experts will present the latest regulatory requirements in their respective fields, clarify uncertainties and answer participants' questions."
 }
