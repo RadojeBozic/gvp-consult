@@ -1,3 +1,5 @@
+import { isEnglish } from '../../locales/index.js'
+import { englishNews } from './english.js'
 import petImage from '../../assets/images/news/2026-07-06-pet-recycled-content.jpg'
 import fcmImage from '../../assets/images/news/2026-07-06-fcm-migration-content.jpg'
 import pfasImage from '../../assets/images/news/2026-07-28-pfas-doc.jpg'
@@ -71,5 +73,12 @@ export const news = [
 ]
 
 export function newsUrl(slug) {
-  return `/vesti/${slug}.html`
+  return isEnglish ? `/en/news/${slug}.html` : `/vesti/${slug}.html`
 }
+
+export function localizedNews() {
+  return isEnglish
+    ? news.filter(post => englishNews[post.slug]).map(post => ({ ...post, ...englishNews[post.slug] }))
+    : news
+}
+export function hasEnglishVersion(slug) { return Boolean(englishNews[slug]) }

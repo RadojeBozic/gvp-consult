@@ -1,4 +1,5 @@
 <script setup>
+import { t } from '../locales/index.js'
 import logo from '../assets/images/gvp_logo.png'
 import { Mail, Phone } from '@lucide/vue'
 </script>
@@ -17,9 +18,7 @@ import { Mail, Phone } from '@lucide/vue'
             />
 
             <p class="text-gray-300 leading-relaxed">
-                Konsultantska podrška za bezbednost proizvoda,
-                regulatornu usklađenost, DoC dokumentaciju,
-                kozmetičke proizvode, ambalažu za hranu i laboratorije.
+                {{ t("Konsultantska podrška za bezbednost proizvoda, regulatornu usklađenost, DoC dokumentaciju, kozmetičke proizvode, ambalažu za hranu i laboratorije.") }}
             </p>
 
             </div>
@@ -27,18 +26,18 @@ import { Mail, Phone } from '@lucide/vue'
             <div>
 
             <h3 class="font-semibold text-lg mb-4">
-                Brza navigacija
+                {{ t("Brza navigacija") }}
             </h3>
 
             <ul class="space-y-3 text-gray-300">
 
-                <li><a href="#home">Početna</a></li>
-                <li><a href="#about">O nama</a></li>
-                <li><a href="#services">Usluge</a></li>
-                <li><a href="#blog">Blog</a></li>
-                <li><a href="#events">Događaji</a></li>
-                <li><a href="#news">Vesti</a></li>
-                <li><a href="#contact">Kontakt</a></li>
+                <li><a href="#home">{{ t("Početna") }}</a></li>
+                <li><a href="#about">{{ t("O nama") }}</a></li>
+                <li><a href="#services">{{ t("Usluge") }}</a></li>
+                <li><a href="#blog">{{ t("Blog") }}</a></li>
+                <li><a href="#events">{{ t("Događaji") }}</a></li>
+                <li><a href="#news">{{ t("Vesti") }}</a></li>
+                <li><a href="#contact">{{ t("Kontakt") }}</a></li>
 
             </ul>
 
@@ -47,7 +46,7 @@ import { Mail, Phone } from '@lucide/vue'
             <div>
 
             <h3 class="font-semibold text-lg mb-4">
-                Kontakt
+                {{ t("Kontakt") }}
             </h3>
 
             <div class="space-y-4">
@@ -71,7 +70,7 @@ import { Mail, Phone } from '@lucide/vue'
                 <span class="inline-flex items-center justify-center w-6 h-6 rounded bg-[#0A66C2] text-white text-sm font-bold">
                     in
                 </span>
-                LinkedIn profil
+                {{ t("LinkedIn profil") }}
                 </a>
 
             </div>
@@ -83,7 +82,7 @@ import { Mail, Phone } from '@lucide/vue'
         <div
             class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-gray-700 text-center text-gray-400"
         >
-            © 2026 GVP Consult · Gordana Vraštanović Pavićević · Sva prava zadržana
+            {{ t("© 2026 GVP Consult · Gordana Vraštanović Pavićević · Sva prava zadržana") }}
         </div>
 
         </footer>

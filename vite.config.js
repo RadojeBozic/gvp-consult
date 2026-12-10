@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 
-const sectionPages = ['./vesti/', './dogadjaji/'].flatMap((path) => {
+const sectionPages = ['./vesti/', './dogadjaji/', './en/news/'].flatMap((path) => {
   const directory = new URL(path, import.meta.url)
   return readdirSync(directory)
     .filter((name) => name.endsWith('.html'))
@@ -18,7 +18,7 @@ export default defineConfig({
   ],
   build: {
     rolldownOptions: {
-      input: [fileURLToPath(new URL('./index.html', import.meta.url)), ...sectionPages],
+      input: [fileURLToPath(new URL('./index.html', import.meta.url)), fileURLToPath(new URL('./en/index.html', import.meta.url)), ...sectionPages],
     },
   },
 })

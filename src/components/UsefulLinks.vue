@@ -1,3 +1,7 @@
+<script setup>
+import { t } from '../locales/index.js'
+</script>
+
 <template>
 <section class="py-20 bg-[#f8f5f1]">
 
@@ -5,11 +9,11 @@
 
     <div class="text-center mb-12">
       <span class="uppercase text-orange-500 tracking-widest text-sm">
-        Korisni linkovi
+        {{ t("Korisni linkovi") }}
       </span>
 
       <h2 class="text-4xl font-serif font-bold mt-4">
-        Relevantne institucije
+        {{ t("Relevantne institucije") }}
       </h2>
 
       <div class="section-divider"></div>
@@ -18,19 +22,19 @@
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
 
       <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        Ministarstvo zdravlja
+        {{ t("Ministarstvo zdravlja") }}
       </a>
 
       <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        Institut za javno zdravlje
+        {{ t("Institut za javno zdravlje") }}
       </a>
 
       <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        Evropska regulativa
+        {{ t("Evropska regulativa") }}
       </a>
 
       <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        Nacionalne laboratorije
+        {{ t("Nacionalne laboratorije") }}
       </a>
 
     </div>

@@ -1,4 +1,5 @@
 <script setup>
+import { t } from '../locales/index.js'
 import {
   Award,
   ShieldCheck,
@@ -10,23 +11,23 @@ import {
 const benefits = [
   {
     icon: Award,
-    title: 'Stručno iskustvo'
+    title: t("Stručno iskustvo")
   },
   {
     icon: ShieldCheck,
-    title: 'Regulatorna usklađenost'
+    title: t("Regulatorna usklađenost")
   },
   {
     icon: Lightbulb,
-    title: 'Praktična rešenja'
+    title: t("Praktična rešenja")
   },
   {
     icon: Users,
-    title: 'Individualni pristup'
+    title: t("Individualni pristup")
   },
   {
     icon: BriefcaseBusiness,
-    title: 'Podrška poslovanju'
+    title: t("Podrška poslovanju")
   }
 ]
 </script>

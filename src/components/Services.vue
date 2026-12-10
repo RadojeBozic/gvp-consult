@@ -1,4 +1,5 @@
 <script setup>
+import { t } from '../locales/index.js'
 import {
   PackageCheck,
   Sparkles,
@@ -19,90 +20,90 @@ const services = [
   {
     icon: PackageCheck,
     image: posudjeZaHranu,
-    title: 'Ambalaža i posuđe za hranu',
-    lead: 'Materijali i predmeti za kontakt sa hranom, Food Contact Materials (FCM).',
+    title: t("Ambalaža i posuđe za hranu"),
+    lead: t("Materijali i predmeti za kontakt sa hranom, Food Contact Materials (FCM)."),
     items: [
-      'Menadžment testiranjem',
-      'Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU',
-      'Mapiranje tehničke dokumentacije',
-      'Formiranje Deklaracije o usaglašenosti (DoC)',
-      'Priprema nacrta deklaracije i uputstva za upotrebu, u skladu sa propisima',
-      'Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)',
-      'Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima'
+      t("Menadžment testiranjem"),
+      t("Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU"),
+      t("Mapiranje tehničke dokumentacije"),
+      t("Formiranje Deklaracije o usaglašenosti (DoC)"),
+      t("Priprema nacrta deklaracije i uputstva za upotrebu, u skladu sa propisima"),
+      t("Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)"),
+      t("Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima")
     ]
   },
   {
     icon: Sparkles,
     image: kozmetickiProizvodi,
-    title: 'Kozmetički proizvodi',
-    lead: 'Podrška u vezi sa bezbednošću, dokumentacijom, PIF dosijeom i regulatornim zahtevima.',
+    title: t("Kozmetički proizvodi"),
+    lead: t("Podrška u vezi sa bezbednošću, dokumentacijom, PIF dosijeom i regulatornim zahtevima."),
     items: [
-      'Menadžment testiranjem',
-      'Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU',
-      'Mapiranje tehničke dokumentacije',
-      'Plan aktivnosti u cilju izrade Dosijea sa informacijama o proizvodu (PIF)',
-      'Priprema nacrta deklaracije u skladu sa propisima',
-      'Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)',
-      'Pomoć pri kategorizaciji graničnih proizvoda',
-      'Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima'
+      t("Menadžment testiranjem"),
+      t("Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU"),
+      t("Mapiranje tehničke dokumentacije"),
+      t("Plan aktivnosti u cilju izrade Dosijea sa informacijama o proizvodu (PIF)"),
+      t("Priprema nacrta deklaracije u skladu sa propisima"),
+      t("Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)"),
+      t("Pomoć pri kategorizaciji graničnih proizvoda"),
+      t("Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima")
     ]
   },
   {
     icon: ToyBrick,
     image: proizvodiZaDecu,
-    title: 'Igračke i proizvodi za decu',
-    lead: 'Savetovanje u vezi sa dokumentacijom, testiranjem i zahtevima za proizvode namenjene deci.',
+    title: t("Igračke i proizvodi za decu"),
+    lead: t("Savetovanje u vezi sa dokumentacijom, testiranjem i zahtevima za proizvode namenjene deci."),
     items: [
-      'Menadžment testiranjem',
-      'Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU',
-      'Mapiranje tehničke dokumentacije',
-      'Plan aktivnosti u cilju izrade Deklaracije o usaglašenosti',
-      'Priprema nacrta deklaracije u skladu sa propisima',
-      'Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)',
-      'Pomoć pri kategorizaciji graničnih proizvoda',
-      'Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima'
+      t("Menadžment testiranjem"),
+      t("Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU"),
+      t("Mapiranje tehničke dokumentacije"),
+      t("Plan aktivnosti u cilju izrade Deklaracije o usaglašenosti"),
+      t("Priprema nacrta deklaracije u skladu sa propisima"),
+      t("Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)"),
+      t("Pomoć pri kategorizaciji graničnih proizvoda"),
+      t("Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima")
     ]
   },
   {
     icon: ScanFace,
     image: nakitBizuterija,
-    title: 'Kontakt sa kožom i sluzokožom',
-    lead: 'Predmeti namenjeni za kontakt sa kožom i sluzokožom, uključujući nakit i boje za tetovažu.',
+    title: t("Kontakt sa kožom i sluzokožom"),
+    lead: t("Predmeti namenjeni za kontakt sa kožom i sluzokožom, uključujući nakit i boje za tetovažu."),
     items: [
-      'Menadžment testiranjem',
-      'Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU',
-      'Mapiranje tehničke dokumentacije',
-      'Plan aktivnosti u cilju izrade Deklaracije o usklađenosti',
-      'Priprema nacrta deklaracije u skladu sa propisima',
-      'Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)',
-      'Pomoć pri kategorizaciji graničnih proizvoda',
-      'Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima'
+      t("Menadžment testiranjem"),
+      t("Provera izveštaja o ispitivanju i usklađenosti sa propisima Republike Srbije i/ili EU"),
+      t("Mapiranje tehničke dokumentacije"),
+      t("Plan aktivnosti u cilju izrade Deklaracije o usklađenosti"),
+      t("Priprema nacrta deklaracije u skladu sa propisima"),
+      t("Pomoć pri formiranju dokumenta o Dobroj proizvođačkoj praksi (GMP zahtevi)"),
+      t("Pomoć pri kategorizaciji graničnih proizvoda"),
+      t("Druge savetodavne usluge u cilju poslovanja usklađenog sa relevantnim propisima")
     ]
   },
   {
     icon: FlaskConical,
     image: laboratorije,
-    title: 'Laboratorije',
-    lead: 'Podrška laboratorijama za ispitivanje bezbednosti, usaglašenosti i zdravstvene ispravnosti.',
+    title: t("Laboratorije"),
+    lead: t("Podrška laboratorijama za ispitivanje bezbednosti, usaglašenosti i zdravstvene ispravnosti."),
     items: [
-      'Stručna podrška planiranju razvoja i proširenja obima akreditacije i obima ispitivanja',
-      'Validacija metoda, analiza rezultata ispitivanja i stručna podrška u tumačenju propisa',
-      'Stručna pomoć u planiranju razvoja laboratorija',
-      'Kontinualno praćenje propisa iz oblasti ekspertiza',
-      'Stručna pomoć za izjave o usaglašenosti proizvoda i stručna mišljenja na osnovu rezultata ispitivanja'
+      t("Stručna podrška planiranju razvoja i proširenja obima akreditacije i obima ispitivanja"),
+      t("Validacija metoda, analiza rezultata ispitivanja i stručna podrška u tumačenju propisa"),
+      t("Stručna pomoć u planiranju razvoja laboratorija"),
+      t("Kontinualno praćenje propisa iz oblasti ekspertiza"),
+      t("Stručna pomoć za izjave o usaglašenosti proizvoda i stručna mišljenja na osnovu rezultata ispitivanja")
     ]
   },
   {
     icon: FileCheck2,
     image: docDokumentacija,
-    title: 'Kontrola kvaliteta i regulatorna usklađenost',
-    lead: 'Tumačenje domaćih i EU propisa, procena rizika i stručna savetovanja.',
+    title: t("Kontrola kvaliteta i regulatorna usklađenost"),
+    lead: t("Tumačenje domaćih i EU propisa, procena rizika i stručna savetovanja."),
     items: [
-      'Tumačenje rezultata ispitivanja i usklađenosti sa domaćim i EU propisima',
-      'Menadžment testiranjem',
-      'Zastupanje kod nadležnih inspekcijskih organa po potrebi',
-      'Komunikacija sa Ministarstvom zdravlja po potrebi',
-      'Obuka o usklađenosti sa propisima o bezbednosti proizvoda prema potrebama klijenta'
+      t("Tumačenje rezultata ispitivanja i usklađenosti sa domaćim i EU propisima"),
+      t("Menadžment testiranjem"),
+      t("Zastupanje kod nadležnih inspekcijskih organa po potrebi"),
+      t("Komunikacija sa Ministarstvom zdravlja po potrebi"),
+      t("Obuka o usklađenosti sa propisima o bezbednosti proizvoda prema potrebama klijenta")
     ]
   }
 ]
@@ -113,19 +114,17 @@ const services = [
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-12">
         <span class="uppercase text-orange-500 text-sm tracking-widest">
-          Usluge
+          {{ t("Usluge") }}
         </span>
 
         <h2 class="text-4xl font-serif font-bold mt-4 text-[#222222]">
-          Oblasti stručne podrške
+          {{ t("Oblasti stručne podrške") }}
         </h2>
 
         <div class="section-divider"></div>
 
         <p class="text-gray-600 max-w-3xl mx-auto mt-5 leading-relaxed">
-          Konsultantska podrška obuhvata proveru dokumentacije, regulatornu
-          usklađenost, komunikaciju sa laboratorijama i praktične smernice za
-          bezbedno stavljanje proizvoda na tržište.
+          {{ t("Konsultantska podrška obuhvata proveru dokumentacije, regulatornu usklađenost, komunikaciju sa laboratorijama i praktične smernice za bezbedno stavljanje proizvoda na tržište.") }}
         </p>
       </div>
 

@@ -1,14 +1,15 @@
 <script setup>
+import { t } from '../locales/index.js'
 import heroImage from '../assets/images/supermarkt.jpg'
 import { ShieldCheck, FileCheck2 } from '@lucide/vue'
 
 const tickerItems = [
-  'Ambalaža za hranu',
-  'Kozmetički proizvodi',
-  'Predmeti opšte upotrebe',
-  'DoC i PIF dokumentacija',
-  'Procena rizika i regulatorne usklađenosti proizvoda',
-  'Provera dokumentacije i komunikacija sa laboratorijama'
+  t("Ambalaža za hranu"),
+  t("Kozmetički proizvodi"),
+  t("Predmeti opšte upotrebe"),
+  t("DoC i PIF dokumentacija"),
+  t("Procena rizika i regulatorne usklađenosti proizvoda"),
+  t("Provera dokumentacije i komunikacija sa laboratorijama")
 ]
 </script>
 
@@ -25,28 +26,25 @@ const tickerItems = [
         <h1
           class="text-4xl md:text-5xl xl:text-[54px] font-serif font-bold leading-[1.08] mt-4 mb-6 text-[#222222]"
         >
-          Konsultantske usluge za bezbednost proizvoda
+          {{ t("Konsultantske usluge za bezbednost proizvoda") }}
         </h1>
 
         <p class="text-gray-700 text-lg leading-relaxed mb-7 max-w-2xl">
-          Stručna podrška proizvođačima, uvoznicima, distributerima i
-          laboratorijama u oblasti predmeta opšte upotrebe, ambalaže za hranu,
-          kozmetike, igračaka i proizvoda koji dolaze u kontakt sa kožom i
-          sluzokožom.
+          {{ t("Stručna podrška proizvođačima, uvoznicima, distributerima i laboratorijama u oblasti predmeta opšte upotrebe, ambalaže za hranu, kozmetike, igračaka i proizvoda koji dolaze u kontakt sa kožom i sluzokožom.") }}
         </p>
 
         <div class="grid sm:grid-cols-2 gap-4 mb-8 max-w-2xl">
           <div class="flex items-start gap-3">
             <ShieldCheck class="w-6 h-6 text-orange-500 mt-1 shrink-0" />
             <p class="text-gray-700">
-              Procena rizika i regulatorne usklađenosti proizvoda
+              {{ t("Procena rizika i regulatorne usklađenosti proizvoda") }}
             </p>
           </div>
 
           <div class="flex items-start gap-3">
             <FileCheck2 class="w-6 h-6 text-orange-500 mt-1 shrink-0" />
             <p class="text-gray-700">
-              Provera dokumentacije i komunikacija sa laboratorijama
+              {{ t("Provera dokumentacije i komunikacija sa laboratorijama") }}
             </p>
           </div>
         </div>
@@ -56,14 +54,14 @@ const tickerItems = [
             href="#services"
             class="bg-orange-500 text-white px-7 py-3 rounded hover:bg-orange-600 transition"
           >
-            Pogledajte usluge
+            {{ t("Pogledajte usluge") }}
           </a>
 
           <a
             href="#contact"
             class="border border-gray-700 px-7 py-3 rounded hover:bg-gray-900 hover:text-white transition"
           >
-            Kontaktirajte nas
+            {{ t("Kontaktirajte nas") }}
           </a>
         </div>
       </div>
@@ -71,7 +69,7 @@ const tickerItems = [
       <div>
         <img
           :src="heroImage"
-          alt="Proizvodi na tržištu i bezbednost ambalaže"
+          :alt="t('Proizvodi na tržištu i bezbednost ambalaže')"
           class="rounded-xl shadow-2xl w-full h-[300px] md:h-[360px] lg:h-[380px] object-cover"
         />
       </div>

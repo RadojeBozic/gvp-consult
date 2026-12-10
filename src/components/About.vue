@@ -1,4 +1,5 @@
 <script setup>
+import { t, isEnglish } from '../locales/index.js'
 import {
   CheckCircle2,
   FileCheck2,
@@ -13,33 +14,33 @@ import gocaImage from '../assets/images/goca4.png'
 const highlights = [
   {
     icon: ShieldCheck,
-    title: 'Višedecenijsko iskustvo',
-    text: 'Iskustvo u oblasti bezbednosti predmeta opšte upotrebe, primeni i tumačenju propisa Republike Srbije i EU.'
+    title: t("Višedecenijsko iskustvo"),
+    text: t("Iskustvo u oblasti bezbednosti predmeta opšte upotrebe, primeni i tumačenju propisa Republike Srbije i EU.")
   },
   {
     icon: FlaskConical,
-    title: 'Laboratorijska praksa',
-    text: 'Iskustvo kao analitičar i rukovodilac, u razvoju metoda, tumačenju rezultata ispitivanja, davanju stručnih mišljenja i akreditaciji u skladu sa SRPS EN 17025.'
+    title: t("Laboratorijska praksa"),
+    text: t("Iskustvo kao analitičar i rukovodilac, u razvoju metoda, tumačenju rezultata ispitivanja, davanju stručnih mišljenja i akreditaciji u skladu sa SRPS EN 17025.")
   },
   {
     icon: Scale,
-    title: 'Nacionalni propisi',
-    text: 'Aktivni učesnik izrade nacionalnih propisa iz oblasti predmeta opšte upotrebe.'
+    title: t("Nacionalni propisi"),
+    text: t("Aktivni učesnik izrade nacionalnih propisa iz oblasti predmeta opšte upotrebe.")
   },
   {
     icon: FileCheck2,
-    title: 'DoC, PIF i dokumentacija',
-    text: 'Iskustvo u formiranju DoC, delova za dosije sa informacijama o proizvodu (PIF) i druge regulatorne dokumentacije.'
+    title: t("DoC, PIF i dokumentacija"),
+    text: t("Iskustvo u formiranju DoC, delova za dosije sa informacijama o proizvodu (PIF) i druge regulatorne dokumentacije.")
   },
   {
     icon: GraduationCap,
-    title: 'Predavanja i edukacije',
-    text: 'Stručna predavanja, edukacije, seminari, obuke i savetovanja.'
+    title: t("Predavanja i edukacije"),
+    text: t("Stručna predavanja, edukacije, seminari, obuke i savetovanja.")
   },
   {
     icon: CheckCircle2,
-    title: 'Praktična rešenja',
-    text: 'Praktična rešenja za proizvođače, uvoznike, distributere i laboratorije.'
+    title: t("Praktična rešenja"),
+    text: t("Praktična rešenja za proizvođače, uvoznike, distributere i laboratorije.")
   }
 ]
 </script>
@@ -59,27 +60,23 @@ const highlights = [
 
       <div>
         <span class="uppercase text-orange-500 text-sm tracking-widest">
-          Ko stoji iza GVP Consult?
+          {{ t("Ko stoji iza GVP Consult?") }}
         </span>
 
         <h2 class="text-4xl font-serif font-bold mt-4 mb-4 text-[#222222]">
-          Gordana Vraštanović Pavićević, dipl. hem.
+          {{ t("Gordana Vraštanović Pavićević, dipl. hem.") }}
         </h2>
 
         <p class="text-lg font-semibold text-orange-600 mb-6">
-          Specijalista sanitarne hemije · PR GVP CONSULT
+          {{ t("Specijalista sanitarne hemije · PR GVP CONSULT") }}
         </p>
 
         <p class="text-gray-700 mb-4 leading-relaxed">
-          GVP Consult pruža stručnu podršku proizvođačima, uvoznicima,
-          distributerima i laboratorijama u oblasti bezbednosti predmeta opšte
-          upotrebe, regulatorne usklađenosti, dokumentacije i kontrole kvaliteta.
+          {{ t("GVP Consult pruža stručnu podršku proizvođačima, uvoznicima, distributerima i laboratorijama u oblasti bezbednosti predmeta opšte upotrebe, regulatorne usklađenosti, dokumentacije i kontrole kvaliteta.") }}
         </p>
 
         <p class="text-gray-700 mb-6 leading-relaxed">
-          Fokus konsultantskog rada je na praktičnoj primeni propisa,
-          smanjenju poslovnih rizika, pravilnoj pripremi dokumentacije i
-          sigurnijem plasmanu proizvoda na tržište.
+          {{ t("Fokus konsultantskog rada je na praktičnoj primeni propisa, smanjenju poslovnih rizika, pravilnoj pripremi dokumentacije i sigurnijem plasmanu proizvoda na tržište.") }}
         </p>
 
         <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -105,19 +102,19 @@ const highlights = [
 
         <div class="flex flex-wrap gap-4">
           <a
-            href="/biografija.html"
+            :href="isEnglish ? '/en/biography.html' : '/biografija.html'"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-block bg-orange-500 text-white px-6 py-3 rounded hover:bg-orange-600 transition"
           >
-            Detaljna biografija
+            {{ t("Detaljna biografija") }}
           </a>
 
           <a
             href="#contact"
             class="inline-block border border-orange-500 text-orange-600 px-6 py-3 rounded hover:bg-orange-500 hover:text-white transition"
           >
-            Zakažite konsultacije
+            {{ t("Zakažite konsultacije") }}
           </a>
         </div>
       </div>

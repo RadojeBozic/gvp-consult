@@ -1,3 +1,7 @@
+<script setup>
+import { t } from '../locales/index.js'
+</script>
+
 <template>
 <section class="py-20 bg-white">
 
@@ -5,11 +9,11 @@
 
     <div class="text-center mb-12">
       <span class="uppercase text-orange-500 tracking-widest text-sm">
-        Preporuke
+        {{ t("Preporuke") }}
       </span>
 
       <h2 class="text-4xl font-serif font-bold mt-4">
-        Šta klijenti kažu o saradnji
+        {{ t("Šta klijenti kažu o saradnji") }}
       </h2>
 
       <div class="section-divider"></div>
@@ -19,28 +23,28 @@
 
       <div class="bg-[#f8f5f1] p-8 rounded-lg shadow">
         <p class="italic text-gray-600">
-          "Profesionalan pristup i jasne smernice tokom celog procesa."
+          {{ t("\"Profesionalan pristup i jasne smernice tokom celog procesa.\"") }}
         </p>
         <p class="mt-4 font-semibold">
-          Proizvođač ambalaže
+          {{ t("Proizvođač ambalaže") }}
         </p>
       </div>
 
       <div class="bg-[#f8f5f1] p-8 rounded-lg shadow">
         <p class="italic text-gray-600">
-          "Velika pomoć pri usklađivanju dokumentacije."
+          {{ t("\"Velika pomoć pri usklađivanju dokumentacije.\"") }}
         </p>
         <p class="mt-4 font-semibold">
-          Laboratorija
+          {{ t("Laboratorija") }}
         </p>
       </div>
 
       <div class="bg-[#f8f5f1] p-8 rounded-lg shadow">
         <p class="italic text-gray-600">
-          "Konkretni saveti i brzo rešavanje problema."
+          {{ t("\"Konkretni saveti i brzo rešavanje problema.\"") }}
         </p>
         <p class="mt-4 font-semibold">
-          Distributer kozmetike
+          {{ t("Distributer kozmetike") }}
         </p>
       </div>
 
