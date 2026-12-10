@@ -36,8 +36,8 @@ import coverImage from '../../../assets/images/news/nova_ogranicenja.jpg'
       </ul>
       <h3 class="mt-8 text-xl font-semibold">Particularly important for food packaging: REACH + PPWR</h3>
       <p>Food packaging manufacturers and importers need to consider the requirements of two regulatory frameworks together:</p>
-      <p><strong>REACH — Regulation (EU) 2024/2462:</strong>from 10 October 2026, it sets specific restrictions on PFHxA, its salts and related substances in paper and board used as food contact materials.</p>
-      <p><strong>PPWR — Regulation (EU) 2025/40:</strong>from 12 August 2026, it introduces restrictions on PFAS in food contact packaging, with the following limits:</p>
+      <p><strong>REACH — Regulation (EU) 2024/2462:</strong> from 10 October 2026, it sets specific restrictions on PFHxA, its salts and related substances in paper and board used as food contact materials.</p>
+      <p><strong>PPWR — Regulation (EU) 2025/40:</strong> from 12 August 2026, it introduces restrictions on PFAS in food contact packaging, with the following limits:</p>
       <ul class="list-disc space-y-2 pl-6">
         <li>25 ppb for individual PFAS, excluding polymeric PFAS from quantification;</li>
         <li>250 ppb for the sum of PFAS, subject to the prescribed analytical conditions;</li>

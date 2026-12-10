@@ -51,7 +51,7 @@ import coverImage from '../../../assets/images/news/2026-07-28-pfas-doc.jpg'
     <div class="mt-8">
 
       <a
-        href="https://cfrep.eu/guidelines-for-demonstration-of-compliance-with-pfas-requirements-under-article-55-ppwr/"
+        href="https://lnkd.in/dQ85G_uW"
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center text-orange-600 font-semibold hover:underline"

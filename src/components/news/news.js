@@ -78,7 +78,11 @@ export function newsUrl(slug) {
 
 export function localizedNews() {
   return isEnglish
-    ? news.filter(post => englishNews[post.slug]).map(post => ({ ...post, ...englishNews[post.slug] }))
+    ? news.map(post => {
+      const translation = englishNews[post.slug]
+      if (!translation) throw new Error(`Missing English news translation: ${post.slug}`)
+      return { ...post, ...translation }
+    })
     : news
 }
 export function hasEnglishVersion(slug) { return Boolean(englishNews[slug]) }
