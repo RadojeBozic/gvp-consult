@@ -83,6 +83,9 @@ import { Mail, Phone } from '@lucide/vue'
             class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-gray-700 text-center text-gray-400"
         >
             {{ t("© 2026 GVP Consult · Gordana Vraštanović Pavićević · Sva prava zadržana") }}
+            <p class="mt-2 text-sm">
+                {{ t('Izrada sajta:') }} <a href="https://express-web.express/" class="text-gray-300 underline underline-offset-4 hover:text-orange-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-400">Express Web</a>
+            </p>
         </div>
 
         </footer>

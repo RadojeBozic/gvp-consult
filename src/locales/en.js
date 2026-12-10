@@ -125,7 +125,7 @@ export default {
   "Da, konsultacije su moguće online i uživo.": "Yes. Consultations are available online and in person.",
   "Korisni linkovi": "Useful links",
   "Relevantne institucije": "Relevant institutions",
-  "Ministarstvo zdravlja": "Ministry of Health",
+  "Ministarstvo zdravlja": "Ministry of Health of Serbia",
   "Institut za javno zdravlje": "Institute of Public Health",
   "Evropska regulativa": "European regulations",
   "Nacionalne laboratorije": "National laboratories",
@@ -240,5 +240,9 @@ export default {
   "Razgovore o konkretnim situacijama iz prakse u vezi sa PPWR zahtevima sa kojima se domaće kompanije susreću prilikom izvoza u EU.": "Discussion of real-life situations concerning PPWR requirements that Serbian companies encounter when exporting to the EU.",
   "Objašnjenja i smernice za prilagođavanje dizajna ambalaže zahtevima reciklabilnosti i pripremu za nove zahteve u vezi sa recikliranom plastikom.": "Explanations and guidance on adapting packaging design to recyclability requirements and preparing for new requirements concerning recycled plastics.",
   "Tumačenje novog pravilnika Republike Srbije u kontekstu povezanosti bezbednosti ambalaže, održivosti, reciklabilnosti i usklađenosti sa regulativom EU.": "Interpretation of Serbia's new Rulebook in the context of the links between packaging safety, sustainability, recyclability and EU regulatory compliance.",
-  "Tri stručnjakinje iz svojih oblasti predstaviće najnovije regulatorne zahteve, razjasniti nedoumice i odgovarati na pitanja učesnika.": "Three experts will present the latest regulatory requirements in their respective fields, clarify uncertainties and answer participants' questions."
+  "Tri stručnjakinje iz svojih oblasti predstaviće najnovije regulatorne zahteve, razjasniti nedoumice i odgovarati na pitanja učesnika.": "Three experts will present the latest regulatory requirements in their respective fields, clarify uncertainties and answer participants' questions.",
+  "Izrada sajta:": "Website by",
+  "Institut za javno zdravlje Srbije „Batut“": "Institute of Public Health of Serbia “Batut”",
+  "EU propisi za materijale u kontaktu sa hranom": "EU Legislation on Food Contact Materials",
+  "Direkcija za nacionalne referentne laboratorije": "Directorate for National Reference Laboratories"
 }

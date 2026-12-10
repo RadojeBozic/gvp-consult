@@ -1,5 +1,12 @@
 <script setup>
 import { t } from '../locales/index.js'
+
+const links = [
+  { name: 'Ministarstvo zdravlja', href: 'https://www.zdravlje.gov.rs/' },
+  { name: 'Institut za javno zdravlje Srbije „Batut“', href: 'https://www.batut.org.rs/' },
+  { name: 'EU propisi za materijale u kontaktu sa hranom', href: 'https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/legislation_en' },
+  { name: 'Direkcija za nacionalne referentne laboratorije', href: 'https://dnrl.minpolj.gov.rs/lat/index.html' },
+]
 </script>
 
 <template>
@@ -21,20 +28,13 @@ import { t } from '../locales/index.js'
 
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
 
-      <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        {{ t("Ministarstvo zdravlja") }}
-      </a>
-
-      <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        {{ t("Institut za javno zdravlje") }}
-      </a>
-
-      <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        {{ t("Evropska regulativa") }}
-      </a>
-
-      <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg">
-        {{ t("Nacionalne laboratorije") }}
+      <a
+        v-for="link in links"
+        :key="link.href"
+        :href="link.href"
+        class="bg-white p-6 rounded-lg shadow hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700"
+      >
+        {{ t(link.name) }}
       </a>
 
     </div>
