@@ -244,5 +244,12 @@ export default {
   "Izrada sajta:": "Website by",
   "Institut za javno zdravlje Srbije „Batut“": "Institute of Public Health of Serbia “Batut”",
   "EU propisi za materijale u kontaktu sa hranom": "EU Legislation on Food Contact Materials",
-  "Direkcija za nacionalne referentne laboratorije": "Directorate for National Reference Laboratories"
+  "Direkcija za nacionalne referentne laboratorije": "Directorate for National Reference Laboratories",
+  "Otvori u aplikaciji za e-poštu": "Open in email app",
+  "Popunite ovo polje.": "Please fill out this field.",
+  "Unesite ispravnu e-mail adresu.": "Please enter a valid email address.",
+  "Otvori ponovo": "Open again",
+  "Obriši unos": "Clear form",
+  "Poruku šaljete iz svoje aplikacije za e-poštu. Unos se ne briše nakon pokušaja otvaranja.": "You send the message from your email app. Your entries are kept after the attempt to open it.",
+  "Pokušali smo da otvorimo pripremljenu poruku. Šaljete je iz svoje aplikacije za e-poštu; sajt ne može da potvrdi otvaranje ni slanje. Ako se aplikacija nije otvorila, pokušajte ponovo ili kopirajte našu e-mail adresu.": "We tried to open the prepared message. You send it from your email app; this website cannot confirm opening or sending. If the app did not open, try again or copy our email address."
 }
